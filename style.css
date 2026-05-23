@@ -1,0 +1,100 @@
+:root {
+    --bg-color: #f0f7ff;
+    --primary-color: #4a90e2;
+    --accent-color: #50e3c2;
+    --text-color: #2c3e50;
+    --danger: #ff6b6b;
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: 'Comic Sans MS', 'Chalkboard SE', sans-serif; /* Friendly fonts */
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    color: var(--text-color);
+}
+
+.app-container {
+    background: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+header h1 {
+    color: var(--primary-color);
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+}
+
+.input-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+input, select, #add-btn {
+    padding: 12px;
+    border-radius: 12px;
+    border: 2px solid #ddd;
+    font-size: 1rem;
+}
+
+#add-btn {
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#add-btn:hover {
+    background-color: #3bc7a8;
+    transform: translateY(-2px);
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+.hw-item {
+    background: #fff;
+    border: 2px solid #f0f0f0;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    animation: slideIn 0.3s ease;
+}
+
+.hw-item.high { border-left: 8px solid var(--danger); }
+.hw-item.low { border-left: 8px solid var(--primary-color); }
+
+.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+    background: #e8fdf9;
+}
+
+.delete-btn {
+    background: var(--danger);
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
